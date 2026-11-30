@@ -1,12 +1,13 @@
 const portfolio = {
-    "tema": {
-        "corPrimaria": "#2563eb",
-        "corFundo": "#0f172a",
-        "corCard": "#1e293b",
-        "corTexto": "#f8fafc"
-    },
+  "tema": {
+    "corPrimaria": "#581c87",
+    "corSecundaria": "#3b0764", 
+    "corFundo": "#0f172a",
+    "corCard": "#1e293b",
+    "corTexto": "#f8fafc"
+  },
     "perfil": {
-        "nome": "Gabriel Marques",
+        "nome": "Fabrício Argolo",
         "cargo": "Estudante de Tecnologia | Desenvolvedor(a)",
         "resumo": "Apaixonado por resolver problemas com código, aprender novas tecnologias e construir projetos práticos.",
         "foto": "./assets/avatar-placeholder.png",
@@ -62,6 +63,7 @@ const portfolio = {
                     ],
                     "link": "#"
                 }
+                
             ]
         }
     ]
